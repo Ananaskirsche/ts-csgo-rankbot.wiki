@@ -1,0 +1,3 @@
+
+# ts-csgo-rankbot
+The ts-csgo-rankbot is a server query bot written for the Teamspeak3 server. Its intention is to synchronize server groups, which display the rank of a player in CS:GO, with the rank in the game. This is necessary because player ranks can change over time. Since it is very demanding, updating every players rank manually (especially for communities with large player bases), we wanted to automate this process.
